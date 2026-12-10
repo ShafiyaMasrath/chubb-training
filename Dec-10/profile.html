@@ -1,0 +1,605 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shafiya Masrath | Resume</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background: #eeede8;
+    color: #292c31;
+    font-family: Arial, sans-serif;
+    line-height: 1.65;
+}
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 9%;
+    background: #eeede8;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #45484c;
+    margin-left: 25px;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #a45d46;
+}
+.hero {
+    background: #26333a;
+    color: #fff;
+    padding: 65px 10%;
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+.profile {
+    width: 230px;
+    height: 270px;
+    object-fit: cover;
+    border: 6px solid #ffffff;
+    outline: 1px solid #b78a70;
+}
+.hero-text {
+    flex: 1;
+}
+.eyebrow {
+    color: #d5ad8c;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: normal;
+    line-height: 1.15;
+    margin: 12px 0;
+}
+.hero h2 {
+    color: #d7b99f;
+    font-size: 20px;
+    font-weight: normal;
+}
+.hero p {
+    color: #d0d5d6;
+    max-width: 550px;
+    margin-top: 18px;
+    font-size: 15px;
+}
+.hero-bottom {
+    display: flex;
+    gap: 35px;
+    margin-top: 28px;
+}
+.hero-bottom strong {
+    display: block;
+    color: #d7b99f;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: normal;
+}
+.hero-bottom small {
+    color: #d0d5d6;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+/* Page layout */
+.layout {
+    max-width: 1120px;
+    margin: 55px auto;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: 310px 1fr;
+    gap: 55px;
+}
+/* Sidebar */
+.sidebar {
+    background: #e3e1d9;
+    padding: 30px;
+    height: fit-content;
+}
+.sidebar h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+.side-section {
+    margin-bottom: 35px;
+}
+.side-section p {
+    font-size: 13px;
+    color: #5d6060;
+    margin-bottom: 9px;
+}
+
+.side-section a {
+    color: #985b43;
+    text-decoration: none;
+}
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.tag-list span {
+    background: #f7f5ef;
+    border: 1px solid #d5d1c6;
+    padding: 6px 10px;
+    font-size: 12px;
+}
+/* Main sections */
+.main-content section {
+    margin-bottom: 43px;
+}
+.section-label {
+    color: #a0644c;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+.main-content h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    margin: 5px 0 18px;
+}
+.main-content .about-text {
+    color: #5c6061;
+    font-size: 15px;
+    max-width: 650px;
+}
+/* Experience */
+.experience-item {
+    padding: 0 0 25px 22px;
+    margin-left: 5px;
+    border-left: 2px solid #c3a18a;
+    position: relative;
+}
+.experience-item::before {
+    content: "";
+    position: absolute;
+    left: -6px;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #a0644c;
+}
+.experience-item h3 {
+    font-size: 18px;
+    font-weight: 600;
+}
+.experience-item .company {
+    color: #a0644c;
+    font-size: 13px;
+    margin: 3px 0 8px;
+}
+.experience-item p {
+    color: #65696a;
+    font-size: 14px;
+}
+/* Education */
+.education-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #d8d6ce;
+}
+.education-item h3 {
+    font-size: 16px;
+    font-weight: 600;
+}
+.education-item p {
+    color: #737574;
+    font-size: 13px;
+}
+.education-item small {
+    color: #a0644c;
+    white-space: nowrap;
+}
+/* Projects */
+.project {
+    padding: 18px 20px;
+    background: #e4e1d8;
+    margin-bottom: 12px;
+    border-left: 3px solid #a0644c;
+}
+.project h3 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.project p {
+    color: #646766;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Contact footer */
+
+footer {
+    background: #26333a;
+    color: white;
+    padding: 45px 10%;
+}
+
+footer h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+footer p {
+    color: #d0d5d6;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+footer a {
+    color: #d7b99f;
+    text-decoration: none;
+}
+
+.copyright {
+    border-top: 1px solid #526067;
+    margin-top: 30px;
+    padding-top: 18px;
+    font-size: 12px;
+}
+
+/* Responsive */
+
+@media(max-width: 750px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav a {
+        margin: 0 7px;
+    }
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 45px 8%;
+        gap: 25px;
+    }
+    .profile {
+        width: 180px;
+        height: 210px;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        margin: 30px auto;
+    }
+
+    .hero-bottom {
+        gap: 20px;
+    }
+
+    .education-item {
+        flex-direction: column;
+        gap: 2px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav>
+    <div class="logo">SM.</div>
+
+    <div>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+
+<header class="hero">
+
+    <img src="profile.jpg" alt="Shafiya Masrath" class="profile">
+
+    <div class="hero-text">
+
+        <div class="eyebrow">Software · Architecture · Leadership</div>
+
+        <h1>Shafiya Masrath</h1>
+
+        <h2>Senior Software Architect</h2>
+
+        <p>
+            I have spent the last 18 years working with software,
+            solving technical challenges and helping teams build
+            applications that make a difference.
+        </p>
+
+        <div class="hero-bottom">
+
+            <div>
+                <strong>18+</strong>
+                <small>YEARS EXPERIENCE</small>
+            </div>
+
+            <div>
+                <strong>15+</strong>
+                <small>PROJECTS DELIVERED</small>
+            </div>
+
+            <div>
+                <strong>06</strong>
+                <small>CORE TECHNOLOGY AREAS</small>
+            </div>
+
+        </div>
+
+    </div>
+</header>
+
+<!-- Two column layout -->
+
+<div class="layout">
+
+    <!-- Left Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="side-section">
+            <h3>Let's connect</h3>
+
+            <p>Hyderabad, India</p>
+            <p>+91 XXXXX XXXXX</p>
+            <p>
+                <a href="mailto:yourmail@example.com">
+                    yourmail@example.com
+                </a>
+            </p>
+            <p><a href="#">LinkedIn Profile ↗</a></p>
+            <p><a href="#">GitHub Profile ↗</a></p>
+        </div>
+
+        <div class="side-section">
+            <h3>Technical skills</h3>
+
+            <div class="tag-list">
+                <span>Java</span>
+                <span>C#</span>
+                <span>Python</span>
+                <span>.NET</span>
+                <span>JavaScript</span>
+                <span>React</span>
+                <span>Node.js</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>SQL</span>
+                <span>MongoDB</span>
+                <span>AWS</span>
+                <span>Azure</span>
+            </div>
+        </div>
+
+        <div class="side-section">
+            <h3>Areas of focus</h3>
+
+            <p>Software Architecture</p>
+            <p>System Design</p>
+            <p>Application Development</p>
+            <p>Cloud Solutions</p>
+            <p>Technical Leadership</p>
+            <p>Agile Development</p>
+        </div>
+
+        <div class="side-section">
+            <h3>Languages</h3>
+            <p>English</p>
+            <p>Hindi</p>
+            <p>Telugu</p>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <section id="about">
+
+            <div class="section-label">A little introduction</div>
+            <h2>About Me</h2>
+
+            <p class="about-text">
+                I enjoy the process of taking an idea and figuring
+                out how to turn it into something useful. Over the
+                years, my work has involved application development,
+                software architecture and working with different
+                teams to solve business problems.
+
+                <br><br>
+
+                I believe the best technical solutions are the ones
+                that are reliable, easy to maintain and genuinely
+                useful to the people working with them.
+            </p>
+
+        </section>
+
+        <section id="experience">
+
+            <div class="section-label">My professional journey</div>
+            <h2>Work Experience</h2>
+
+            <div class="experience-item">
+                <h3>Senior Software Architect</h3>
+                <div class="company">
+                    ABC Technologies · 2020 – Present
+                </div>
+                <p>
+                    Responsible for designing application architecture,
+                    reviewing technical solutions and working alongside
+                    development teams. Focused on scalability,
+                    performance and maintainable code.
+                </p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Software Development Lead</h3>
+                <div class="company">
+                    XYZ Solutions · 2015 – 2020
+                </div>
+                <p>
+                    Managed development activities and worked closely
+                    with project teams. Helped resolve technical
+                    challenges, improve existing systems and deliver
+                    projects on schedule.
+                </p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Software Developer</h3>
+                <div class="company">
+                    Tech Innovations · 2008 – 2015
+                </div>
+                <p>
+                    Worked on web applications, database integration
+                    and software maintenance. Built a strong foundation
+                    in programming and application development.
+                </p>
+            </div>
+
+        </section>
+
+        <section id="education">
+
+            <div class="section-label">Academic background</div>
+            <h2>Education</h2>
+
+            <div class="education-item">
+                <div>
+                    <h3>Master of Technology</h3>
+                    <p>Computer Science and Engineering</p>
+                    <p>University Name</p>
+                </div>
+                <small>2006 – 2008</small>
+            </div>
+
+            <div class="education-item">
+                <div>
+                    <h3>Bachelor of Technology</h3>
+                    <p>Computer Science and Engineering</p>
+                    <p>University Name</p>
+                </div>
+                <small>2002 – 2006</small>
+            </div>
+
+        </section>
+
+        <section id="projects">
+
+            <div class="section-label">A few things I've worked on</div>
+            <h2>Selected Projects</h2>
+
+            <div class="project">
+                <h3>Enterprise Management System</h3>
+                <p>
+                    A business application designed to bring
+                    different operations together and simplify
+                    day-to-day workflows.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Cloud-Based Application</h3>
+                <p>
+                    Worked on application architecture with
+                    a focus on scalability, performance and
+                    secure data handling.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Business Automation Platform</h3>
+                <p>
+                    Helped automate repetitive business processes
+                    through application development and API integration.
+                </p>
+            </div>
+
+        </section>
+
+        <section>
+
+            <div class="section-label">Continuous learning</div>
+            <h2>Certifications</h2>
+
+            <p>AWS Certified Solutions Architect</p>
+            <p>Microsoft Azure Fundamentals</p>
+            <p>Certified Scrum Master</p>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- Footer -->
+
+<footer id="contact">
+
+    <div class="eyebrow">Have a project in mind?</div>
+
+    <h2>Let's have a conversation.</h2>
+
+    <p>
+        I'm always interested in meeting people,
+        exchanging ideas and exploring good opportunities.
+    </p>
+
+    <p>
+        Email:
+        <a href="mailto:yourmail@example.com">
+            yourmail@example.com
+        </a>
+    </p>
+
+    <div class="copyright">
+        © 2026 Shafiya Masrath. All rights reserved.
+    </div>
+
+</footer>
+
+</body>
+</html>
