@@ -1,0 +1,31 @@
+<p>cities works!</p>
+<h2>City List</h2>
+
+<button (click)="toggleCities()">
+  Show / Hide
+</button>
+
+<button (click)="clearAll()">
+  Clear All
+</button>
+
+<table>
+  <tr>
+    <th>S.No</th>
+    <th>City</th>
+    <th>Action</th>
+  </tr>
+  @for(c of cities;track c;let i=$index){
+    <tr>
+      <td>{{i+1}}</td>
+      <td>{{c}}</td>
+      <td><button (click)="deleteCity(i)">Delete</button></td>
+    </tr>
+  }
+  @empty{
+    <tr>
+      <td colspan="3">No cities available</td>
+    </tr>
+
+  }
+</table>

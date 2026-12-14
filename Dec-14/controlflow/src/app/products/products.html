@@ -1,0 +1,32 @@
+<h1>Products</h1>
+<table border="1">
+  <tr>
+    <th>Product</th>
+    <th>Status</th>
+    <th>Purchase</th>
+  </tr>
+  @for(prod of products; track prod) {
+    <tr>
+      <td>{{prod.name}},</td>
+      <td>
+        @if(prod.stock>5){
+          <p style="color:green">In Stock</p>
+        }
+        @else if(prod.stock>1 && prod.stock<=5){
+          <p style="color:orange">Low Stock</p>
+        }
+        @else {
+          <p style="color:red">Out of Stock</p>
+        }
+      </td>
+      <td>
+        @if(prod.stock>0){
+          <button (click)="purchase(prod)">Purchase</button>
+        }
+        @else {
+          <button disabled>Purchase</button>
+        }
+      </td>
+    </tr>
+  }
+</table>
