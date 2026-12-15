@@ -1,0 +1,60 @@
+
+<div class="container">
+
+  <div class="score-box">
+
+    <h2>Live Cricket Score</h2>
+
+    <h1>{{ score.value }}</h1>
+
+    <p>Total Runs</p>
+
+    <button (click)="addRuns(1)">+1</button>
+
+    <button (click)="addRuns(4)">+4</button>
+
+    <button (click)="addRuns(6)">+6</button>
+
+    <br><br>
+
+    <button (click)="resetScore()">Reset Score</button>
+
+  </div>
+
+  <div class="subscribers">
+
+    <!-- Subscriber 1 -->
+    <div class="subscriber">
+
+      <h3>Subscriber 1</h3>
+
+      <h1>{{ subscriber1 ? currentScore : '—' }}</h1>
+
+      @if (!subscriber1) {
+        <button (click)="subscribe1()">Subscribe</button>
+      }
+      @else {
+        <button (click)="unsubscribe1()">Unsubscribe</button>
+      }
+
+    </div>
+
+    <!-- Subscriber 2 -->
+    <div class="subscriber">
+
+      <h3>Subscriber 2</h3>
+
+      <h1>{{ subscriber2 ? currentScore2 : '—' }}</h1>
+
+      @if (!subscriber2) {
+        <button (click)="subscribe2()">Subscribe</button>
+      }
+      @else {
+        <button (click)="unsubscribe2()">Unsubscribe</button>
+      }
+
+    </div>
+
+  </div>
+
+</div>

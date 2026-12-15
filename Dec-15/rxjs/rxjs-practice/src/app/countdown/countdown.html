@@ -1,0 +1,30 @@
+
+<div class="container">
+
+  <div class="timer-box">
+
+    <h3>Countdown Timer</h3>
+
+    <h1>{{ formattedTime }}</h1>
+
+    <p>{{ status }}</p>
+
+    <div class="buttons">
+
+      <button class="start" (click)="startTimer()">
+        Start Timer
+      </button>
+
+      <button class="stop" (click)="stopTimer()">
+        Stop Timer
+      </button>
+
+      <button class="reset" (click)="resetTimer()">
+        Reset Timer
+      </button>
+
+    </div>
+
+  </div>
+
+</div>

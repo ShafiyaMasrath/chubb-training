@@ -1,0 +1,76 @@
+
+<div class="container">
+
+  <h2> Shopping Cart</h2>
+
+  <div class="cart">
+
+    <p>Current Cart Count</p>
+
+    <h1>{{ count }}</h1>
+
+    <button (click)="removeProduct()">− Remove</button>
+
+    <button (click)="addProduct()">+ Add Product</button>
+
+  </div>
+
+  <div class="subscribers">
+
+    <div class="subscriber">
+
+      <h3>Subscriber 1</h3>
+
+      <p>
+        {{ subscriber1 ? 'Subscribed' : 'Not subscribed' }}
+      </p>
+
+      <h2>{{ subscriber1 ? count : '—' }}</h2>
+
+      @if (!subscriber1) {
+        <button (click)="subscribe1()">Subscribe</button>
+      }
+      @else {
+        <button (click)="unsubscribe1()">Unsubscribe</button>
+      }
+
+    </div>
+
+    <div class="subscriber">
+
+      <h3>Subscriber 2</h3>
+
+      <p>
+        {{ subscriber2 ? 'Subscribed' : 'Not subscribed' }}
+      </p>
+
+      <h2>{{ subscriber2 ? count : '—' }}</h2>
+
+      @if (!subscriber2) {
+        <button (click)="subscribe2()">Subscribe</button>
+      }
+      @else {
+        <button (click)="unsubscribe2()">Unsubscribe</button>
+      }
+
+    </div>
+
+  </div>
+
+  <div class="console">
+
+    <h3>Console Output</h3>
+
+    @if (output.length === 0) {
+      <p>No subscriber output yet.</p>
+    }
+
+    @for (message of output; track $index) {
+      <p>{{ message }}</p>
+    }
+
+  </div>
+
+  <button class="reset" (click)="reset()">Reset Demo</button>
+
+</div>
