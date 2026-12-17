@@ -1,0 +1,53 @@
+<h2>Customer Information</h2>
+<p>Policy Number: {{ policyNumber | mask }}</p>
+<p>Account Number: {{ accountNumber | mask }}</p>
+<p>Mobile Number: {{ mobileNumber | mask }}</p>
+<p>Grade: {{ grade | grade }}</p>
+<h2>File Size Converter</h2>
+
+<p>{{ 500 | fileSize }}</p>
+<p>{{ 1024 | fileSize }}</p>
+<p>{{ 2048 | fileSize }}</p>
+<p>{{ 1048576 | fileSize }}</p>
+<p>{{ 1073741824 | fileSize }}</p>
+<h2>Discount Calculator</h2>
+
+<p>Original Price: ₹1000</p>
+
+<p>Default Discount (10%): 
+  {{ 1000 | discount }}
+</p>
+
+<p>Discount (20%): 
+  {{ 1000 | discount:20 }}
+</p>
+
+<p>Discount (50%): 
+  {{ 1000 | discount:50 }}
+</p>
+<h1>Content Projection Demo</h1>
+
+<div class="card-container">
+
+    <app-card>
+
+        <h2>Employee Details</h2>
+
+        <p>Name: Rahul Sharma</p>
+        <p>Department: IT</p>
+        <p>Salary: 50000</p>
+
+    </app-card>
+
+    <app-card>
+
+        <h2>Insurance Policy</h2>
+
+        <p>Policy ID: 1001</p>
+        <p>Policy Type: Health Insurance</p>
+
+        <button>View Policy</button>
+
+    </app-card>
+
+</div>

@@ -1,0 +1,7 @@
+<div *ngIf="policy; else notFound">
+  <h2>{{ policy.name }}</h2>
+  <p>Premium: ₹{{ policy.premium }}</p>
+  <p>{{ policy.details }}</p>
+</div>
+<ng-template #notFound><p>Policy not found.</p></ng-template>
+<a routerLink="/policies">Back</a>
