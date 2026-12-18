@@ -1,0 +1,16 @@
+
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-profile',
+  standalone: true,
+  imports: [],
+  templateUrl: './profile.html'
+})
+export class Profile {
+
+  name = 'Emily Johnson';
+  username = 'emilys';
+  email = 'emily.johnson@x.dummyjson.com';
+
+}
