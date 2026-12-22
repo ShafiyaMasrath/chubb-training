@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shafi\\OneDrive\\Documents\\C#-prac\\Solid\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E427E3C-0BC1-4BB0-BAAA-DEFB094993A8}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\shafi\\onedrive\\documents\\c#-prac\\solid\\consoleapp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E427E3C-0BC1-4BB0-BAAA-DEFB094993A8}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E427E3C-0BC1-4BB0-BAAA-DEFB094993A8}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\shafi\\onedrive\\documents\\c#-prac\\solid\\consoleapp1\\consoleapp1\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E427E3C-0BC1-4BB0-BAAA-DEFB094993A8}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E427E3C-0BC1-4BB0-BAAA-DEFB094993A8}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\shafi\\onedrive\\documents\\c#-prac\\solid\\consoleapp1\\consoleapp1\\ocp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E427E3C-0BC1-4BB0-BAAA-DEFB094993A8}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\ocp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E427E3C-0BC1-4BB0-BAAA-DEFB094993A8}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\shafi\\onedrive\\documents\\c#-prac\\solid\\consoleapp1\\consoleapp1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E427E3C-0BC1-4BB0-BAAA-DEFB094993A8}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\C#-prac\\Solid\\ConsoleApp1\\ConsoleApp1\\ReportService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\ReportService.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\C#-prac\\Solid\\ConsoleApp1\\ConsoleApp1\\ReportService.cs",
+              "RelativeToolTip": "ConsoleApp1\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:53:10.703Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OCP.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\C#-prac\\Solid\\ConsoleApp1\\ConsoleApp1\\OCP.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\OCP.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\C#-prac\\Solid\\ConsoleApp1\\ConsoleApp1\\OCP.cs",
+              "RelativeToolTip": "ConsoleApp1\\OCP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:34:53.724Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\C#-prac\\Solid\\ConsoleApp1\\ConsoleApp1\\Employee.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Employee.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\C#-prac\\Solid\\ConsoleApp1\\ConsoleApp1\\Employee.cs",
+              "RelativeToolTip": "ConsoleApp1\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:08:06.423Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\C#-prac\\Solid\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\C#-prac\\Solid\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:07:52.077Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
