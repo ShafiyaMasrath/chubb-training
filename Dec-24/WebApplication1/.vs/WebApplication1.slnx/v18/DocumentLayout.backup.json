@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\web\\webapplication1\\webapplication1\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\web\\webapplication1\\webapplication1\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\web\\webapplication1\\webapplication1\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\web\\webapplication1\\webapplication1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\web\\webapplication1\\webapplication1\\views\\employeecontroller\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\employeecontroller\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\web\\webapplication1\\webapplication1\\views\\employeecontroller\\salary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\employeecontroller\\salary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\web\\webapplication1\\webapplication1\\views\\employeecontroller\\department.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\employeecontroller\\department.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\web\\webapplication1\\webapplication1\\views\\student\\firstname.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74607B72-7F6C-4554-A0AB-6B8EC1B5BAED}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\student\\firstname.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Controllers\\StudentController.cs*",
+              "RelativeToolTip": "WebApplication1\\Controllers\\StudentController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T05:26:58.91Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Views\\Student\\Index.cshtml*",
+              "RelativeToolTip": "WebApplication1\\Views\\Student\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-24T05:47:30.346Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Views\\EmployeeController\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\EmployeeController\\Index.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Views\\EmployeeController\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\EmployeeController\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-24T06:34:06.71Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Department.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Views\\EmployeeController\\Department.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\EmployeeController\\Department.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Views\\EmployeeController\\Department.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\EmployeeController\\Department.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-24T06:34:44.455Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Controllers\\EmployeeController.cs*",
+              "RelativeToolTip": "WebApplication1\\Controllers\\EmployeeController.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T06:33:25.237Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-24T05:51:52.508Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FirstName.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Views\\Student\\FirstName.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Student\\FirstName.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Views\\Student\\FirstName.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Student\\FirstName.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-24T05:48:25.159Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Salary.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Views\\EmployeeController\\Salary.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\EmployeeController\\Salary.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\web\\WebApplication1\\WebApplication1\\Views\\EmployeeController\\Salary.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\EmployeeController\\Salary.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-24T06:35:13.808Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
