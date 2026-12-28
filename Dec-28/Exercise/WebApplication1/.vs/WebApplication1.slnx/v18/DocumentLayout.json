@@ -1,0 +1,332 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\views\\vehicle\\expensive.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\vehicle\\expensive.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\views\\employee\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\employee\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\views\\vehicle\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\vehicle\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\views\\reservation\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\reservation\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\views\\reservation\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\reservation\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\views\\movie\\recommendations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\movie\\recommendations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\controllers\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|c:\\users\\shafi\\onedrive\\documents\\chubb-training\\chubb-training\\dec-28\\web-application\\webapplication1\\webapplication1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1139E486-A36B-6B58-4965-3753D45010A4}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T13:39:00.553Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Employee\\Register.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Employee\\Register.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Employee\\Register.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Employee\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T13:38:28.383Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T13:36:51.846Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Models\\Employee.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T13:35:40.703Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Expensive.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Vehicle\\Expensive.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Vehicle\\Expensive.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Vehicle\\Expensive.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Vehicle\\Expensive.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T13:34:55.588Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Vehicle\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Vehicle\\Index.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Vehicle\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Vehicle\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T06:28:45.147Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VehicleController.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Controllers\\VehicleController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\VehicleController.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Controllers\\VehicleController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\VehicleController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwEIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:44:47.093Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Models\\Vehicle.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:42:31.906Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Book.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Reservation\\Book.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Reservation\\Book.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Reservation\\Book.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Reservation\\Book.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:30:04.438Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Confirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Reservation\\Confirmation.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Reservation\\Confirmation.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Reservation\\Confirmation.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Reservation\\Confirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:27:39.714Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReservationController.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Controllers\\ReservationController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\ReservationController.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Controllers\\ReservationController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\ReservationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:22:03.567Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\MovieController.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\MovieController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T04:47:34.921Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Recommendations.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Movie\\Recommendations.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Movie\\Recommendations.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Movie\\Recommendations.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Movie\\Recommendations.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:12:39.077Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Movie\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Movie\\Index.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Movie\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Movie\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T04:52:49.95Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Student\\Create.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Student\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T04:14:44.658Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Controllers\\Student.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\Student.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Controllers\\Student.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T04:13:08.695Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Student\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Student\\Details.cshtml",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Views\\Student\\Details.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Student\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T04:15:13.638Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\shafi\\OneDrive\\Documents\\chubb-training\\chubb-training\\Dec-28\\Web-application\\WebApplication1\\WebApplication1\\Models\\Student.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T04:13:43.381Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

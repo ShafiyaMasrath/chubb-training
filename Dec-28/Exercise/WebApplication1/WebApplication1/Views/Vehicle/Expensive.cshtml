@@ -1,0 +1,29 @@
+﻿@model List<WebApplication1.Models.Vehicle>
+
+<h1>Vehicles Above ₹2,00,000</h1>
+
+<table class="table table-bordered">
+
+    <tr>
+        <th>Id</th>
+        <th>Brand</th>
+        <th>Model Name</th>
+        <th>Price</th>
+    </tr>
+
+    @foreach (var vehicle in Model)
+    {
+        <tr>
+            <td>@vehicle.Id</td>
+            <td>@vehicle.Brand</td>
+            <td>@vehicle.ModelName</td>
+            <td>₹@vehicle.Price</td>
+        </tr>
+    }
+
+</table>
+
+<a asp-controller="Vehicle"
+   asp-action="Index">
+    Back to All Vehicles
+</a>
