@@ -1,0 +1,15 @@
+<a routerLink="/products" class="back-link">← Back to products</a>
+@if (error) { <p class="error">{{ error }}</p> }
+@if (product; as p) {
+  <section class="details">
+    <img [src]="p.thumbnail" [alt]="p.title" />
+    <div>
+      <span class="category">{{ p.category }}</span>
+      <h1>{{ p.title }}</h1>
+      <p>{{ p.description }}</p>
+      <h2>{{ p.price | currency:'USD' }}</h2>
+      <p>Available stock: {{ p.stock }}</p>
+      <a class="button" [routerLink]="['/products/edit', p.id]">Edit Product</a>
+    </div>
+  </section>
+}

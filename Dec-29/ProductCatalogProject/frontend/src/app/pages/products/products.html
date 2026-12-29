@@ -1,0 +1,25 @@
+<section class="page-heading">
+  <div><h1>Products</h1><p>Browse and manage your product catalog.</p></div>
+  <a class="button" routerLink="/products/new">+ Add Product</a>
+</section>
+@if (loading) { <p class="message">Loading products...</p> }
+@if (error) { <p class="error">{{ error }}</p> }
+@if (!loading && products.length === 0 && !error) { <p class="message">No products found.</p> }
+<div class="product-grid">
+  @for (product of products; track product.id) {
+    <article class="product-card">
+      <img [src]="product.thumbnail" [alt]="product.title" />
+      <div class="card-content">
+        <span class="category">{{ product.category }}</span>
+        <h2>{{ product.title }}</h2>
+        <p class="price">{{ product.price | currency:'USD' }}</p>
+        <p class="stock">Stock: {{ product.stock }}</p>
+        <div class="actions">
+          <a [routerLink]="['/products', product.id]">Details</a>
+          <a [routerLink]="['/products/edit', product.id]">Edit</a>
+          <button class="danger" (click)="deleteProduct(product.id)">Delete</button>
+        </div>
+      </div>
+    </article>
+  }
+</div>

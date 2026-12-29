@@ -1,0 +1,17 @@
+<a routerLink="/products" class="back-link">← Back to products</a>
+<h1>{{ id ? 'Edit Product' : 'Add Product' }}</h1>
+@if (error) { <p class="error">{{ error }}</p> }
+<form [formGroup]="form" (ngSubmit)="save()" class="product-form">
+  <label>Title<input formControlName="title" /></label>
+  @if (form.controls.title.touched && form.controls.title.invalid) { <small>Title is required (max 150 characters).</small> }
+  <label>Description<textarea rows="3" formControlName="description"></textarea></label>
+  <label>Category<input formControlName="category" placeholder="e.g. beauty" /></label>
+  @if (form.controls.category.touched && form.controls.category.invalid) { <small>Category is required.</small> }
+  <label>Price<input type="number" step="0.01" formControlName="price" /></label>
+  @if (form.controls.price.touched && form.controls.price.invalid) { <small>Price must be greater than 0.</small> }
+  <label>Stock<input type="number" formControlName="stock" /></label>
+  @if (form.controls.stock.touched && form.controls.stock.invalid) { <small>Stock cannot be negative.</small> }
+  <label>Thumbnail image URL<input formControlName="thumbnail" placeholder="https://..." /></label>
+  @if (form.controls.thumbnail.touched && form.controls.thumbnail.invalid) { <small>Enter a valid HTTP or HTTPS URL.</small> }
+  <div class="form-actions"><button class="primary" type="submit" [disabled]="saving">{{ saving ? 'Saving...' : 'Save Product' }}</button><a routerLink="/products">Cancel</a></div>
+</form>

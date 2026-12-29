@@ -1,0 +1,6 @@
+<div class="form-card"><h1>Add Employee</h1><form [formGroup]="employeeForm" (ngSubmit)="submit()">
+<div class="field"><label>Name</label><input formControlName="name" placeholder="Employee name">@if(employeeForm.controls.name.touched&&employeeForm.controls.name.invalid){<small class="error">Name is required.</small>}</div>
+<div class="field"><label>Email</label><input type="email" formControlName="email" placeholder="name@example.com">@if(employeeForm.controls.email.touched&&employeeForm.controls.email.invalid){<small class="error">Enter a valid email.</small>}</div>
+<div class="field"><label>Department</label><input formControlName="department" placeholder="IT">@if(employeeForm.controls.department.touched&&employeeForm.controls.department.invalid){<small class="error">Department is required.</small>}</div>
+<div class="field"><label>Salary</label><input type="number" min="0" formControlName="salary"></div>
+@if(errorMessage){<p class="error">{{errorMessage}}</p>}<div class="actions"><button type="submit">Save Employee</button><a class="cancel" routerLink="/employees">Cancel</a></div></form></div>

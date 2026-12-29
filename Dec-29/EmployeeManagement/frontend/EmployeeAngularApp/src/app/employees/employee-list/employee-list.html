@@ -1,0 +1,5 @@
+<section class="heading"><div><h1>Employees</h1><p>Manage your employee records.</p></div><a class="primary" routerLink="/employees/add">+ Add Employee</a></section>
+@if(loading){<p>Loading employees...</p>}@else if(errorMessage){<p class="error">{{errorMessage}}</p>}@else if(employees.length===0){<div class="empty">No employees found. Add your first employee.</div>}@else{
+<div class="table-wrap"><table><thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Department</th><th>Salary</th><th>Actions</th></tr></thead><tbody>
+@for(employee of employees;track employee.id){<tr><td>{{employee.id}}</td><td>{{employee.name}}</td><td>{{employee.email}}</td><td>{{employee.department}}</td><td>{{employee.salary | currency:'INR':'symbol':'1.0-2'}}</td><td class="actions"><a [routerLink]="['/employees',employee.id]">View</a><a [routerLink]="['/employees/edit',employee.id]">Edit</a><button class="danger-link" (click)="deleteEmployee(employee.id)">Delete</button></td></tr>}
+</tbody></table></div>}
